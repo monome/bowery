@@ -19,6 +19,6 @@
 - [timeline.lua](timeline.lua): timeline sequencer
 - [wsyn_patch.lua](wsyn_patch.lua): wsyn example sequencer
 
-scripts with (*) have optional ui when connected to norns
+scripts with (*) have optional ui when connected to norns via [bowering](https://github.com/whimsicalraps/bowering/).
 
 learn how to upload scripts to crow using [***stage one*** of the crow scripting tutorial](https://monome.org/docs/crow/scripting)
