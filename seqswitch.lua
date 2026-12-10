@@ -5,6 +5,7 @@
 
 -- user settings
 public{mode = 'hold'}:options{'hold','zero'} -- when switch closes, should hold last value?
+public{outs = 4}:range(2,4) -- how many outputs to switch through
 
 -- private
 dest = 1
@@ -27,5 +28,5 @@ end
 
 input[2].change = function()
   if public.mode == 'zero' then output[dest].volts = 0 end
-  dest = (dest % 4)+1 -- rotate channel
+  dest = (dest % public.outs)+1 -- rotate channel
 end
